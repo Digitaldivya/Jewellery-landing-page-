@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Divya Jewellers - Sparkle Your Style</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto&display=swap" rel="stylesheet">
+
+  <style>
+
+    /* Global Styles */
+
+    body { margin: 0; font-family: 'Roboto', sans-serif; color: #333; }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+
+    header { background-color: #1a1a1a; padding: 20px 0; text-align: center; }
+
+    header h1 { color: #d4af37; font-family: 'Playfair Display', serif; margin: 0; font-size: 36px; }
+
+    nav a { margin: 0 20px; color: #f0e6d2; font-weight: bold; transition: color 0.3s; }
+
+    nav a:hover { color: #d4af37; }
+
+    /* Hero Section */
+
+    .hero { background: url('luxury-hero.jpg') center/cover no-repeat; height: 600px; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+
+    .hero h2 { font-family: 'Playfair Display', serif; font-size: 56px; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.5); }
+
+    .hero p { font-size: 20px; margin-bottom: 30px; text-shadow: 1px 1px 6px rgba(0,0,0,0.5); }
+
+    .hero button { padding: 18px 40px; font-size: 20px; background-color: #d4af37; border: none; color: #1a1a1a; font-weight: bold; cursor: pointer; border-radius: 5px; transition: background 0.3s; }
+
+    .hero button:hover { background-color: #b9972f; }
+
+    /* Sections */
+
+    section { padding: 80px 20px; text-align: center; }
+
+    section h2 { font-family: 'Playfair Display', serif; font-size: 40px; color: #1a1a1a; margin-bottom: 40px; }
+
+    /* Product Cards */
+
+    .products { display: flex; justify-content: center; flex-wrap: wrap; gap: 40px; }
+
+    .product-card { border: 1px solid #ddd; border-radius: 15px; width: 280px; padding: 20px; transition: transform 0.3s, box-shadow 0.3s; }
+
+    .product-card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+    .product-card img { width: 100%; border-radius: 15px; }
+
+    .product-card h3 { font-family: 'Playfair Display', serif; color: #d4af37; margin: 15px 0 10px; }
+
+    .product-card p { font-size: 16px; color: #555; margin-bottom: 15px; }
+
+    .product-card button { padding: 12px 25px; font-size: 16px; background-color: #d4af37; border: none; color: #1a1a1a; cursor: pointer; border-radius: 5px; transition: background 0.3s; }
+
+    .product-card button:hover { background-color: #b9972f; }
+
+    /* About & Contact */
+
+    section p { font-size: 18px; max-width: 700px; margin: 0 auto; line-height: 1.6; }
+
+    /* Footer */
+
+    footer { background-color: #1a1a1a; color: #f0e6d2; padding: 30px 0; text-align: center; }
+
+    footer a { color: #d4af37; margin: 0 10px; transition: color 0.3s; }
+
+    footer a:hover { color: #f0e6d2; }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1>Divya Jewellers</h1>
+
+    <nav>
+
+      <a href="#collection">Collection</a>
+
+      <a href="#about">About Us</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- Hero Section -->
+
+  <div class="hero">
+
+    <div>
+
+      <h2>Elegance That Speaks Volumes</h2>
+
+      <p>Discover handcrafted jewellery that makes every moment unforgettable.</p>
+
+      <button onclick="window.location.href='#collection'">Shop Collection</button>
+
+    </div>
+
+  </div>
+
+  <!-- Collection Section -->
+
+  <section id="collection">
+
+    <h2>Exclusive Collection</h2>
+
+    <div class="products">
+
+      <div class="product-card">
+
+        <img src="necklace.jpg" alt="Gold Necklace">
+
+        <h3>Gold Necklace</h3>
+
+        <p>Pure 22K gold necklace crafted for every celebration.</p>
+
+        <button>Buy Now</button>
+
+      </div>
+
+      <div class="product-card">
+
+        <img src="diamond-ring.jpg" alt="Diamond Ring">
+
+        <h3>Diamond Ring</h3>
+
+        <p>Elegantly designed diamond rings for unforgettable moments.</p>
+
+        <button>Buy Now</button>
+
+      </div>
+
+      <div class="product-card">
+
+        <img src="earrings.jpg" alt="Designer Earrings">
+
+        <h3>Designer Earrings</h3>
+
+        <p>Unique, handcrafted earrings to shine at any event.</p>
+
+        <button>Buy Now</button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about">
+
+    <h2>About Divya Jewellers</h2>
+
+    <p>At Divya Jewellers, we merge timeless tradition with contemporary elegance. With over 20 years of expertise, our jewellery is designed to celebrate every milestone in your life with unmatched craftsmanship and style.</p>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: contact@divyajewellers.com | Phone: +91 90000 00000</p>
+
+    <p>Visit our store at: 123, Main Street, Hyderabad</p>
+
+    <button onclick="window.location.href='mailto:contact@divyajewellers.com'">Email Us</button>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>&copy; 2025 Divya Jewellers. All Rights Reserved.</p>
+
+    <p>
+
+      <a href="#">Facebook</a> |
+
+      <a href="#">Instagram</a> |
+
+      <a href="#">Twitter</a>
+
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
